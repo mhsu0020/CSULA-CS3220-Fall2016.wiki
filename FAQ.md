@@ -12,18 +12,25 @@
 
 * **Using console.log()**
 
-Sanity check for debugging JavaScript code. Many times new JavaScript developers get confused on code execution order, putting a console.log("whatever message"); helps clarify that. Logging meaningful messages will be more helpful.
+ Sanity check for debugging JavaScript code. Many times new JavaScript developers get confused on code execution order,   putting a console.log("message"); helps clarify that. You can also log objects/functions directly to see what's inside. For example,  
+
+         var myObject = {name: "mike"};
+         console.log(myObject);
+         var myFunction = function(message){
+             alert("my message is: "+message);
+         }
+         console.log(myFunction);
 
 ### Common Issues
 * **My image/CSS/JavaScript file is not loading**
 
-For images, double check and make sure the directoy path/file names are spelled correctly with the correct case.
+ For images, double check and make sure the directoy path/file names are spelled correctly with the correct case.
 
-For CSS and JavaScript files, check the same thing. Do some simple style rules/console.log() to see if the file is loaded then start from there. Open the developer console and look for any errors under the "console" tab.
+ For CSS and JavaScript files, check the same thing. Do some simple style rules/console.log() to see if the file is loaded then start from there. Open the developer console and look for any errors under the "console" tab.
 
 * **My webpage is blank and not showing anything**
 
-Could be an issue with typos in your HTML document or JavaScript errors. Open the developer console and look for errors. Right-click on the page, click "inspect element", and check for HTML errors
+ Could be an issue with typos in your HTML document or JavaScript errors. Open the developer console and look for errors. Right-click on the page, click "inspect element", and check for HTML errors
 
 
 

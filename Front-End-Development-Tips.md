@@ -18,6 +18,24 @@
          }
          console.log(myFunction);
 
+
+### Accessing Elements Created In Code
+
+You can retrieve the created DOM element via document.getElementById or other methods after either:
+
+* Adding your element string to the innerHTML of an exsisting element
+
+
+        var myImgString = '<img id="my-image" src="test.jpg" alt="my test image">';
+        existingDiv.innerHTML+=myImgString;  //img element now added to page
+    
+        ... Some JavaScript Code ...   
+ 
+        //Code in other function after above code was called
+        var myImgElement = document.getElementById("my-image");
+
+* Using the Node manipulation functions: appendChild(), replaceChild(), etc
+
 ### Common Issues
 * **My image/CSS/JavaScript file is not loading**
 

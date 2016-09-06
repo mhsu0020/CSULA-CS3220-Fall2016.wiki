@@ -1,5 +1,3 @@
-## GitHub Classroom
-
 * **The console says "Already up-to-date" when I try to commit**
 
  Make sure to add the files and commit your changes at your root folder (cd to your project top folder)

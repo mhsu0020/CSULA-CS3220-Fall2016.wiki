@@ -10,6 +10,10 @@
 
  The console tab allows you to view printouts (use console.log("my message") just like you used System.out.println() ), and the sources tab allows you view and edit HTML/CSS.
 
+* **Using console.log()**
+
+Sanity check for debugging JavaScript code. Many times new JavaScript developers get confused on code execution order, putting a console.log("whatever message"); helps clarify that. Logging meaningful messages will be more helpful.
+
 ### Common Issues
 * **My image/CSS/JavaScript file is not loading**
 

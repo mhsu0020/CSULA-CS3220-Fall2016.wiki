@@ -1,9 +1,3 @@
-
-
-
-## Front-end Dev (HTML/CSS/JavaScript)
-
-
 ### Debugging Your Code
 
 * **Use Chrome DevTools**

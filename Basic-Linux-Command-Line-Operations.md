@@ -45,3 +45,19 @@ Moving a directory named "example" 1 directory up
 Moving a file named "example.txt" to a folder named "other" that is same level with your current directory
 
     mv example.txt ../other
+
+### Copying Files/Directories
+
+    cp [-r] SOURCE_FILE_DIRECTORY DESTINATION_FILE_DIRECTORY
+
+    The -r flag is needed when you're copying a directory. Source/destination resolution works the same as mv
+
+### Deleting Files/Directories
+
+    rm [-r] FILE_DIRECTORY_TO_DELETE
+
+    The -r flag is needed when you're deleting a directory. **Note that usually you cannot undo a delete on linux systems. Use with caution**
+
+### Editing Files on the Server
+
+I re 

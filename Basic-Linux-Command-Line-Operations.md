@@ -50,13 +50,13 @@ Moving a file named "example.txt" to a folder named "other" that is same level w
 
     cp [-r] SOURCE_FILE_DIRECTORY DESTINATION_FILE_DIRECTORY
 
-    The -r flag is needed when you're copying a directory. Source/destination resolution works the same as mv
+The -r flag is needed when you're copying a directory. Source/destination resolution works the same as mv
 
 ### Deleting Files/Directories
 
     rm [-r] FILE_DIRECTORY_TO_DELETE
 
-    The -r flag is needed when you're deleting a directory. **Note that usually you cannot undo a delete on Linux systems. Use with caution**
+The -r flag is needed when you're deleting a directory. **Note that usually you cannot undo a delete on Linux systems. Use with caution**
 
 ### Editing Files on the Server
 

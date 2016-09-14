@@ -6,6 +6,6 @@ In CS3220, a CS3 account will be provided to you, and you can SSH to the CS3 ser
 
 1. Accessing the server
 
-On OSX via the "Terminal" application or on Windows via git bash/cygwin, run the following command:
+On OSX via the "Terminal" application or on Windows via git bash/cygwin, run the following command (You can of course use Putty to do this):
 
     ssh REPLACE_WITH_REMOTE_SERVER_URL

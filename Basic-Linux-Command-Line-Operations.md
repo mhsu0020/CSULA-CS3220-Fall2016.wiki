@@ -4,6 +4,8 @@ Often times, you will be working with a remote linux server to deploy your web a
 
 In CS3220, a CS3 account will be provided to you, and you can SSH to the CS3 server to deploy your web applications. Feel free to play with the commands on CS3. If you are using OSX, bring up the "Terminal" application and you can play with the same commands. If you are using Windows, use git bash/cygwin to run the commands.
 
+[] denote optional arguments
+
 ## Accessing the server
 
 On OSX via the "Terminal" application or on Windows via git bash/cygwin, run the following command (You can of course use Putty to do this):
@@ -23,3 +25,23 @@ See what files are in the current directory
     ls -la
 
 The "-la" portion of the command are arguments you pass in. "l" is for long listing and "a" is for showing all files. A linux command is a program, just like the Java programs that you made, and it can take command line arguments. You can see a full list of arguments of ls [here](http://linuxcommand.org/man_pages/ls1.html)
+
+### Moving files/directories
+
+    mv SOURCE_FILE_DIRECTORY DESTINATION_FILE_DIRECTORY
+
+Like most Linux commands, the file/directory resolution of the source/destination is relative to your current directory. You can use absolute paths, which means the command will run the same everywhere, or use relative paths, which means the output will be different depending on what is you current working directory. For example:
+
+Moving a file named "example.txt" in your current directory to /home/mike
+    
+    mv example.txt /home/mike
+
+"example.txt" is a relative path, and "/home/mike" is an absolute path (You can tell by the forward slash at the beginning)
+
+Moving a directory named "example" 1 directory up
+
+    mv example ../
+
+Moving a file named "example.txt" to a folder named "other" that is same level with your current directory
+
+    mv example.txt ../other

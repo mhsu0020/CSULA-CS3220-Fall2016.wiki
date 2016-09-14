@@ -16,3 +16,10 @@ On OSX via the "Terminal" application or on Windows via git bash/cygwin, run the
 Always be aware of where you are at in the command line. Many commands take advantage of absolute relative paths. The command to check the current working directory is:
 
     pwd
+
+### Listing the Current Working Directory
+See what files are in the current directory
+
+    ls -la
+
+The "-la" portion of the command are arguments you pass in. "l" is for long listing and "a" is for showing all files. A linux command is a program, just like the Java programs that you made, and it can take command line arguments. You can see a full list of arguments of ls [here](http://linuxcommand.org/man_pages/ls1.html)

@@ -56,8 +56,28 @@ Moving a file named "example.txt" to a folder named "other" that is same level w
 
     rm [-r] FILE_DIRECTORY_TO_DELETE
 
-    The -r flag is needed when you're deleting a directory. **Note that usually you cannot undo a delete on linux systems. Use with caution**
+    The -r flag is needed when you're deleting a directory. **Note that usually you cannot undo a delete on Linux systems. Use with caution**
 
 ### Editing Files on the Server
 
-I re 
+I recommend using Vim to edit files on server, as it is usually present on every Linux system. It is very useful if you want to edit something on the fly without recopying the files. You can of course use Vim to edit files locally. You can create or edit existing files.
+
+    vim FILE_TO_EDIT_OR_CREATE
+
+Vim can be very confusing for beginners. You can follow along the tutorial [here](http://www.openvim.com/). Some basic concepts to get you started.
+
+#### Normal Mode vs Insert Mode
+
+Vim is very powerful because of the many commands you can run to quickly edit large amounts of text. The default mode is normal mode, where on the bottom of the editor various commands can be run.
+
+To switch to insert mode, press i. you can then move the cursor with your keyboard and edit just like your regular text editor.
+
+To exit and save, press ESC to go back to normal mode, then type
+
+    :wq
+
+to save the changes and quit the editor. If you don't want to save the changes, type the following to force quit
+
+    :q!
+
+Some very useful commands are provided [here](http://vim.rtorr.com/), feel free to play around.

@@ -12,6 +12,6 @@ Make sure the jstl jar is to the lib folder under the tomcat directory, and make
 
 [[https://github.com/mhsu0020/CSULA-CS3220-Fall2016/blob/gh-pages/images/servletcompileerror.png]]
 
-Make sure tomcat is added under right click on project -> properties -> targeted runtimes
+Make sure tomcat is added under right click on project -> properties -> targeted runtimes and it is selected
 
 ## Tomcat Problems

@@ -1,5 +1,3 @@
-# Back End Development Tips
-
 ## Compilation Problems
 
 ### JSTL tag compilation error in JSP

@@ -36,7 +36,12 @@ If all fails, perform the follwing steps:
 
 * Stop the tomcat server by pressing the red square
 * Right click on the server under the "Servers" tab, then click on "Clean". This will clear the deployed files in the Tomcat instance
+
+[[https://github.com/mhsu0020/CSULA-CS3220-Fall2016/blob/gh-pages/images/cleantomcat.png]]
+
 * Restart Eclipse
+
+If you can't find the window with these tabs, you probably accidentally closed it. Go to Window -> Perspective -> Reset Persepctive, then reset it to Java EE defaults.
 
 ## Tomcat Errors
 

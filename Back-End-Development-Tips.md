@@ -2,7 +2,7 @@
 
 * What do you mean by "don't hardcode the data" for Lab 3 Part 1?
 
-Since we are using Java Servlets and JSPs to implement the MVC pattern, all data (Events, Users, EventOrgs) should be retrieved in the Servlet, then pass on to the JSP via request.setAttribute. Do not manually type out the event names/orgs data in the JSP/HTML.
+Since we are using Java Servlets and JSPs to implement the MVC pattern, all model data (Events, Users, EventOrgs) should be retrieved in the Servlet controller, then pass on to the JSP view via request.setAttribute. Do not manually create the event names/orgs data in the JSP/HTML.
 
 Please see the [QuizMVC Example](https://github.com/mhsu0020/CSULA-CS3220-Fall2016/tree/master/lecture4-backend-j2ee-intro/code/QuizMVC), specifically [Quizzes.java](https://github.com/mhsu0020/CSULA-CS3220-Fall2016/blob/master/lecture4-backend-j2ee-intro/code/QuizMVC/src/Quizzes.java#L61) and [Quizzes.jsp](https://github.com/mhsu0020/CSULA-CS3220-Fall2016/blob/master/lecture4-backend-j2ee-intro/code/QuizMVC/WebContent/WEB-INF/Quizzes.jsp)
 

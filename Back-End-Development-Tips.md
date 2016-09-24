@@ -1,6 +1,6 @@
 ## Common FAQ
 
-What do you mean by "don't hardcode the data" for Lab 3 Part 1?
+* What do you mean by "don't hardcode the data" for Lab 3 Part 1?
 
 Since we are using Java Servlets and JSPs to implement the MVC pattern, all data (Events, Users, EventOrgs) should be retrieved in the Servlet, then pass on to the JSP via request.setAttribute. Do not manually type out the event names/orgs data in the JSP/HTML.
 

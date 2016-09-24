@@ -12,6 +12,24 @@ Make sure the jstl jar is to the lib folder under the tomcat directory, and make
 
 Make sure tomcat is added under right click on project -> properties -> targeted runtimes and it is selected
 
+## "My project doesn't work" errors
+
+First, identify the type of error. Does the project compile? Check the Servlets and the JSPs.
+
+Is it returning a error code?
+
+* If it's 404 not found, it means that the resource path is incorrect. Check your Servlet mapping and the "Context Root" under "Web Project Settings" in the project properties to see where to navigate to.
+
+* If it's 500, it is a server side error. Something in your Servlet or JSP is causing issues. Read the error message carefully to identify the culprit
+
+### The "reset everything and see if it works" method
+
+If all fails, perform the follwing steps:
+
+* Stop the tomcat server by pressing the red square
+* Right click on the server under the "Servers" tab, then click on "Clean". This will clear the deployed files in the Tomcat instance
+* Restart Eclipse
+
 ## Tomcat Errors
 
 Always read the error message carefully.

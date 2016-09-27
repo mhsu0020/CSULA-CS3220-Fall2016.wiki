@@ -72,7 +72,7 @@ Read the CS3 deployment guide carefully:
 * All the files and subfolders under the project build/classes folder should be transferred to the www/WEB-INF/classes folder under your CS3 account. If your classes are in packages, they should be in their respective package directories.
 * All the files and subfolders under the project WebContent folder, including the images/css/js folders and excluding the META-INF subfolder, should be transfered to the www folder under your CS3 account.
 
-Here is what it might looklike:
+Here is what it might looklike. The filenames of course can be different since you might have different Servlets/Java classes/JSP file names:
 
 Under the www folder:
 

@@ -67,7 +67,24 @@ If eclipse crashed on you before, you restarted eclipse, and you are seeing the 
 
 ### The "I'm confused where to put my files" Problem
 
-Read the CS3 deployment guide carefully.
+Read the CS3 deployment guide carefully:
+
+* All the files and subfolders under the project build/classes folder should be transferred to the www/WEB-INF/classes folder under your CS3 account. If your classes are in packages, they should be in their respective package directories.
+* All the files and subfolders under the project WebContent folder, including the images/css/js folders and excluding the META-INF subfolder, should be transfered to the www folder under your CS3 account.
+
+Here is what it might looklike:
+
+Under the www folder:
+
+[[https://github.com/mhsu0020/CSULA-CS3220-Fall2016/blob/gh-pages/images/cs31.png]]
+
+Under the www/WEB-INF folder:
+
+[[https://github.com/mhsu0020/CSULA-CS3220-Fall2016/blob/gh-pages/images/cs32.png]]
+
+Under the www/WEB-INF/classes folder:
+
+[[https://github.com/mhsu0020/CSULA-CS3220-Fall2016/blob/gh-pages/images/cs33.png]]
 
 ###  Unsupported major.minor version 52.0
 

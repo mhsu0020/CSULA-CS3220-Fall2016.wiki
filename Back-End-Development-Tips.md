@@ -59,6 +59,16 @@ If eclipse crashed on you before, you restarted eclipse, and you are seeing the 
 
 ## CS3 Errors
 
+### Cannot Connect to CS3 Server via Putty/WinSCP/Filezilla
+
+* Make sure you are using the correct username and password
+* Make sure you are using SFTP to transfer files, instead of FTP. Google to see how to use SFTP for your client.
+* Make sure the port number is left as the default setting, which is 22
+
+### The "I'm confused where to put my files" Problem
+
+Read the CS3 deployment guide carefully.
+
 ###  Unsupported major.minor version 52.0
 
 [[https://github.com/mhsu0020/CSULA-CS3220-Fall2016/blob/gh-pages/images/jvmerror.png]]

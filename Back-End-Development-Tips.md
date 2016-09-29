@@ -57,6 +57,12 @@ This means you have a Tomcat server already running locally. Under the Servers t
 
 If eclipse crashed on you before, you restarted eclipse, and you are seeing the message, most likely eclipse failed to kill the tomcat process on your machine. Open task manager on your computer, find any eclipse/Java processes running (the Java process is mostly likely tomcat), and kill them.
 
+###Generic Tomcat error with no error message
+
+[[https://github.com/mhsu0020/CSULA-CS3220-Fall2016/blob/gh-pages/images/tomcatgeneric.png]]
+
+Something is causing Tomcat to not start up. Look at the console tab and see the specific error. Most likely it has to do with two servlets having the same url mapping (leftover from copy-pasting classes). If you can't find the console tab, click on "Window" on the top, then persepctive, then reset perspective.
+
 ## CS3 Errors
 
 ### Cannot Connect to CS3 Server via Putty/WinSCP/Filezilla

@@ -1,4 +1,4 @@
-# Permission Errors
+# Linux/OSX Permission Errors
 
 Go one-level up from the project folder:
 ```
@@ -11,6 +11,16 @@ chmod -R 777 YOUR_PROJECT_FOLDER_NAME
 ```
 
 remember to cd back in the project folder.
+
+# OSX JAVA_HOME
+
+For OSX, use the following command to locate where Java is installed: /usr/libexec/java_home -v 1.8
+
+You can also directly export it as JAVA_HOME and it should work: export JAVA_HOME=`/usr/libexec/java_home`
+
+To ensure that this command is run everytime when you create a terminal, you can add the export command to the ~/.bash_profile file under your user profile directory. 
+
+See [http://stackoverflow.com/a/15826712](http://stackoverflow.com/a/15826712)
 
 # Create New Vanilla Dynamic Web Projects Using the Provided Starter
 

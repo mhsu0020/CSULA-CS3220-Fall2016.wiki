@@ -1,3 +1,17 @@
+# Permission Errors
+
+Go one-level up from the project folder:
+```
+cd ../
+```
+
+Then change permissions of the entire folder:
+```
+chmod -R 777 YOUR_PROJECT_FOLDER_NAME
+```
+
+remember to cd back in the project folder.
+
 # Create New Vanilla Dynamic Web Projects Using the Provided Starter
 
 * Clone the repository

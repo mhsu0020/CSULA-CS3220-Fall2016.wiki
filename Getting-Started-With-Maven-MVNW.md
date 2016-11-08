@@ -37,3 +37,8 @@ See [http://stackoverflow.com/a/15826712](http://stackoverflow.com/a/15826712)
 * Delete the jar files in lib and use pom.xml for dependencies
 * Update the group/artifact/versionId in pom.xml
 * Re-import the project to eclipse by running ./mvnw eclipse:eclipse, then import existing project
+
+# Using the Maven Assembly Plugin/Descriptor to auto-create zip files on package phase
+* create a file called bin.xml under src/assembly. This will tell maven assembly plugin what files to include in the zip. See the example bin.xml: [https://github.com/mhsu0020/CSULA-CS3220-Fall2016/blob/master/lecture8-maven-spring-boot/code/ExampleMavenServletProject/src/assembly/bin.xml](https://github.com/mhsu0020/CSULA-CS3220-Fall2016/blob/master/lecture8-maven-spring-boot/code/ExampleMavenServletProject/src/assembly/bin.xml)
+* Add the maven assembly plugin spec to pom.xml. Remember to change the name of the zip to your own project name. See [https://github.com/mhsu0020/CSULA-CS3220-Fall2016/blob/master/lecture8-maven-spring-boot/code/ExampleMavenServletProject/pom.xml#L121](https://github.com/mhsu0020/CSULA-CS3220-Fall2016/blob/master/lecture8-maven-spring-boot/code/ExampleMavenServletProject/pom.xml#L121) for example.
+* run ./mvnw clean package. The zip files should be in target now.

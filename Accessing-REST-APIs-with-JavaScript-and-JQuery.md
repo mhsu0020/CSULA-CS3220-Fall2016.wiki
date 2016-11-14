@@ -18,7 +18,7 @@ Here is the example we did in class using just plain JavaScript(no external libr
 As you can see from the above example, there is lots of extra code just for checking browser compatibility. To avoid writing browser checking code for AJAX requests, using JQuery AJAX libraries can simplify your code.
 JQuery is a very popular JavaScript library that provides cross-browser AJAX functionalities and query selector APIs if the browser doesn't provide it.
 
-1. Adding JQuery to your front-end application
+### Adding JQuery to your front-end application
 
 Add the CDN script tag to your HTML. You can also download the jQuery file and load it locally.
 
@@ -35,7 +35,7 @@ In the function expression, pass in the jQuery global object like so:
 })(jQuery);
 ```
 
-2. Making requests and using parsed response
+### Using JQuery to make requests and using parsed response
 
 ```
       //JQuery get JSON request. If you want to set headers, you must use the full ajax function via http://api.jquery.com/jquery.ajax/

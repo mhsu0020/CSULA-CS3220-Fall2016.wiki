@@ -8,3 +8,12 @@ AJAX stands for Asynchronous JavaScript and XML (although we will be mostly usin
 ## Plain/Vanilla JavaScript Example
 
 Here is the example we did in class using just plain JavaScript(no external libraries): 
+
+## Using JQuery
+
+As you can see from the above example, there is lots of extra code just for checking browser compatibility. To avoid writing browser checking code for AJAX requests, using JQuery AJAX libraries can simplify your code.
+JQuery is a very popular JavaScript library that provides cross-browser AJAX functionalities, and query selector APIs back when browsers didn't select it.
+
+1. Adding JQuery to your front-end application
+2. Making requests and parsing responses
+

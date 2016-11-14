@@ -9,6 +9,8 @@ AJAX stands for Asynchronous JavaScript and XML (although we will be mostly usin
 
 Here is the example we did in class using just plain JavaScript(no external libraries): 
 
+[https://github.com/mhsu0020/CSULA-CS3220-Fall2016/tree/master/lecture9-rest/code/datagov-alt-fuel](https://github.com/mhsu0020/CSULA-CS3220-Fall2016/tree/master/lecture9-rest/code/datagov-alt-fuel)
+
 ## Using JQuery
 
 As you can see from the above example, there is lots of extra code just for checking browser compatibility. To avoid writing browser checking code for AJAX requests, using JQuery AJAX libraries can simplify your code.

@@ -44,4 +44,4 @@ In the function expression, pass in the jQuery global object like so:
         displayFuelHTML(data);
       });
 ```
-
+There are lots of JQuery tutorials available online for further learning.

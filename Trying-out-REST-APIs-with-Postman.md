@@ -13,3 +13,5 @@ Go to the [Chrome app link](https://chrome.google.com/webstore/detail/postman/fh
 * Once you click send, the response show on the bottom. 
 * You can save the requests in Collections (similar to folders) for further use.
 * If there are any errors, it will also show on the bottom. Double check how you are passing in the parameters, and read the API's documentation for examples of correct request formats.
+
+## [Click here for Postman video tutorial](https://www.youtube.com/watch?v=jBjXVrS8nXs)
